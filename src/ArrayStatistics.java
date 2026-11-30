@@ -20,8 +20,8 @@ public class ArrayStatistics {
         return min;
     }
 
-    static int findSum(int[] numbers){
-        int sum = 0;
+    static long findSum(int[] numbers){
+        long sum = 0;
         for(int i = 0; i < numbers.length; i++){
             sum += numbers[i];
         }

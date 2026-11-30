@@ -1,4 +1,4 @@
-import java.util.*;
+import java.util.Scanner;
 public class NumberClassifier {
     public static void main(String[] args) {
         System.out.print("Enter an integer: ");
@@ -11,7 +11,7 @@ public class NumberClassifier {
             System.out.println("Sign: Positive");
         }
         else if(num == 0){
-            System.out.println("Sign: Null");
+            System.out.println("Sign: Zero");
         }
         else{
             System.out.println("Sign: Negative");

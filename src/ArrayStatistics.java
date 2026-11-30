@@ -10,6 +10,16 @@ public class ArrayStatistics {
         return max;
     }
 
+    static int findMin(int[] numbers){
+        int min = Integer.MAX_VALUE;
+        for(int i = 0; i < numbers.length; i++){
+            if(numbers[i] < min){
+                min = numbers[i];
+            }
+        }
+        return min;
+    }
+
     static int findSum(int[] numbers){
         int sum = 0;
         for(int i = 0; i < numbers.length; i++){
@@ -66,6 +76,7 @@ public class ArrayStatistics {
 
         System.out.println("Test Case 1: ");
         System.out.println("Maximum: " + findMax(numbers));
+        System.out.println("Minimun:" + findMin(numbers));
         System.out.println("Sum: " + findSum(numbers));
         System.out.println("Avg: " + calculateAverage(numbers));
         System.out.println("AboveAverage: " + countAboveAverage(numbers));
@@ -75,6 +86,7 @@ public class ArrayStatistics {
 
         System.out.println("Test Case 2: ");
         System.out.println("Maximum: " + findMax(numbers1));
+        System.out.println("Minimun: " + findMin(numbers1));
         System.out.println("Sum: " + findSum(numbers1));
         System.out.println("Avg: " + calculateAverage(numbers1));
         System.out.println("AboveAverage: " + countAboveAverage(numbers1));
@@ -84,6 +96,7 @@ public class ArrayStatistics {
 
         System.out.println("Test Case 3: ");
         System.out.println("Maximum: " + findMax(numbers2));
+        System.out.println("Minimun: " + findMin(numbers2));
         System.out.println("Sum: " + findSum(numbers2));
         System.out.println("Avg: " + calculateAverage(numbers2));
         System.out.println("AboveAverage: " + countAboveAverage(numbers2));
@@ -93,6 +106,7 @@ public class ArrayStatistics {
 
         System.out.println("Test Case 3: ");
         System.out.println("Maximum: " + findMax(numbers3));
+        System.out.println("Minimun: " + findMin(numbers3));
         System.out.println("Sum: " + findSum(numbers3));
         System.out.println("Avg: " + calculateAverage(numbers3));
         System.out.println("AboveAverage: " + countAboveAverage(numbers3));
